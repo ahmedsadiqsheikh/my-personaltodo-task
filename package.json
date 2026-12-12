@@ -1,0 +1,28 @@
+{
+  "name": "ahmed-productivity-manager",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "icons": "node scripts/make-icons.mjs",
+    "test:ui": "node scripts/ui-check.mjs",
+    "test:push": "node scripts/push-check.mjs",
+    "test:cloud": "node scripts/cloud-check.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "puppeteer-core": "^26.1.0",
+    "vite": "^6.0.0",
+    "web-push": "^4.0.0"
+  }
+}
