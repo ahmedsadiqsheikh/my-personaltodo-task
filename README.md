@@ -36,6 +36,7 @@ Do not copy the `node_modules` folder between computers. The Rollup and esbuild 
 | `npm run test:ui` | Chrome UI checks (needs `npm run dev`) |
 | `npm run test:push` | Closed-app Web Push check (needs `npm run dev` and mock env) |
 | `npm run test:cloud` | Sign-in and sync check (starts its own server) |
+| `npm run test:responsive` | Layout check at phone and tablet sizes (needs `npm run dev`) |
 
 All checks print `PASS` or `FAIL` per item and exit with code 1 on a failure.
 
@@ -51,6 +52,7 @@ All checks print `PASS` or `FAIL` per item and exit with code 1 on a failure.
   ```
 
   It reads the VAPID keys from `.env.local`. Set the two variables back after the test.
+- `test:responsive` opens the app at 360x800, 320x640, 768x1024 and 1280x800. It reports sideways scrolling, elements outside the screen, small tap targets and very small text. Screenshots go to `tmp-shots/`. Set `APP_URL` to use another address.
 - `test:cloud` starts its own mock auth server and its own Vite server on port 5174. Keep port 5174 free.
 
 Use `127.0.0.1` in tests, not `localhost`. On Windows `localhost` can resolve to IPv6 and the mock servers listen on IPv4.

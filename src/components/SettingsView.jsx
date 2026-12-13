@@ -148,7 +148,7 @@ export default function SettingsView({
             value={newListColor}
             onChange={(e) => setNewListColor(e.target.value)}
             aria-label="List color"
-            style={{ width: '48px', padding: '0.2rem', height: '38px' }}
+            className="color-input"
           />
           <button type="submit" className="btn btn-sm btn-primary">
             + Add List

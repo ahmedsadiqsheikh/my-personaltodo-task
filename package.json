@@ -10,7 +10,8 @@
     "icons": "node scripts/make-icons.mjs",
     "test:ui": "node scripts/ui-check.mjs",
     "test:push": "node scripts/push-check.mjs",
-    "test:cloud": "node scripts/cloud-check.mjs"
+    "test:cloud": "node scripts/cloud-check.mjs",
+    "test:responsive": "node scripts/responsive-check.mjs"
   },
   "engines": {
     "node": ">=20"
